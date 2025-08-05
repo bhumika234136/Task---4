@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bhumika Suthar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>👩‍💻 Bhumika Suthar</h1>
+    <p>Creative Web Developer 💻</p>
+  </header>
+
+  <section class="about">
+    <h2>🙋‍♀ About Me</h2>
+    <p>I love building creative and functional web applications using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <section class="projects">
+    <div class="card">
+      <h3>📝 To-Do List</h3>
+      <button onclick="showProject('todo')">View Project</button>
+    </div>
+    <div class="card">
+      <h3>❓ Interactive Quiz</h3>
+      <button onclick="showProject('quiz')">View Project</button>
+    </div>
+    <div class="card">
+      <h3>📬 Contact Form</h3>
+      <button onclick="showProject('contact')">View Project</button>
+    </div>
+    <div class="card">
+      <h3>😂 Joke API</h3>
+      <button onclick="showProject('joke')">View Project</button>
+    </div>
+  </section>
+
+  <div id="project-output" class="project-area"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
